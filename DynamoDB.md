@@ -1,1 +1,0 @@
-DynamoDB usage instructions go here
