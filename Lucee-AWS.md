@@ -1,1 +1,0 @@
-Lucee AWS is a set of CFCs that will help you perform tasks in AWS using CFML.  These CFCs are wrappers for the AWS Java SDK, but presented in a way that accepts simple arguments instead of native java objects.
